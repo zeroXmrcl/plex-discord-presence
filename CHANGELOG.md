@@ -4,6 +4,17 @@ All notable changes to this project are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/), and the
 project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Shorter README with banner.
+- License changed from MIT to PolyForm Noncommercial 1.0.0. Releases up to 2.1.0 stay MIT.
+
+### Added
+
+- Security policy, issue and pull request templates, and Dependabot configuration.
+
 ## [2.1.0] - 2026-11-04
 
 ### Added
